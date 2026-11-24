@@ -5,6 +5,12 @@
   is_proxy = ngcp.has_role(hostname, 'proxy');
   is_lb = ngcp.has_role(hostname, 'lb');
   is_li = ngcp.has_role(hostname, 'li');
+
+  IF sites_enable == 'yes';
+    haproxy_enable = haproxy.enable;
+  ELSE;
+    haproxy_enable = 'no';
+  END;
 -%]
 
 process:
@@ -59,7 +65,7 @@ process:
   # We have to use a truncated process name because that's the COMM limit
   # on Linux (15 characters). Real name: prometheus-haproxy-exporter.
   prometheus-hapr:
-    running: [% monitoring.backend == 'prometheus' && is_lb && haproxy.enable && general.ngcp_type == 'carrier' ? 'true' : 'false' %]
+    running: [% monitoring.backend == 'prometheus' && (is_db || is_mgmt) && haproxy_enable ? 'true' : 'false' %]
 
   snmpd:
     running: true
