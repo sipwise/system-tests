@@ -1,3 +1,24 @@
+ngcp-system-tests (26.0.1.4+0~mr26.0.1.4) unstable; urgency=medium
+
+  [ Michael Prokop ]
+  * [c965b98] MT#63385 Update kernel.core_pattern check for Debian/forky
+
+  [ Guillem Jover ]
+  * [f79c03d] MT#66365 Add support for systemd-coredumpd from Debian forky
+  * [83d4e17] MT#66526 Expect ngcp-pushd to be a HA managed service
+  * [f43adbb] MT#66526 Do not expect the web UI and dnsmasq to run on non-mgmt nodes
+  * [a04d9ee] MT#66526 Make port tests run on all nodes
+  * [df428c9] MT#66526 Fix haproxy expectations
+  * [2f3c57c] MT#66526 Fix Valkey expectations
+  * [d03e41f] MT#66526 Fix nginx expectations
+  * [bf8867d] MT#66526 Remove backwards compatibility code for Debian releases < 13 (trixie)
+  * [c1ed722] MT#66526 Expect the haproxy admin port on web_int and ha_int not sip_int
+  * [65c1da1] MT#66526 Expect snmpd to be running on loopback and mon_int interfaces
+  * [a1dee09] MT#66526 Add multi-site support
+  * [4b48243] MT#66526 Fix haproxy expectations on multi-site (take two)
+
+ -- Sipwise Jenkins Builder <jenkins@sipwise.com>  Fri, 04 Dec 2026 20:18:49 +0100
+
 ngcp-system-tests (26.0.1.3+0~mr26.0.1.3) unstable; urgency=medium
 
   [ Michael Prokop ]
