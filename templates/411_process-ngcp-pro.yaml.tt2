@@ -65,7 +65,7 @@ process:
   # We have to use a truncated process name because that's the COMM limit
   # on Linux (15 characters). Real name: prometheus-haproxy-exporter.
   prometheus-hapr:
-    running: [% monitoring.backend == 'prometheus' && (is_db || is_mgmt) && haproxy_enable ? 'true' : 'false' %]
+    running: [% monitoring.backend == 'prometheus' && (is_db || is_mgmt) && haproxy_enable == 'yes' ? 'true' : 'false' %]
 
   snmpd:
     running: true
