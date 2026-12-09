@@ -1,3 +1,10 @@
+ngcp-system-tests (26.0.1.5+0~mr26.0.1.5) unstable; urgency=medium
+
+  [ Jose Su ]
+  * [754d391] MT#66526 Fix prometheus-haproxy running check when haproxy is disabled
+
+ -- Sipwise Jenkins Builder <jenkins@sipwise.com>  Wed, 09 Dec 2026 08:47:46 +0100
+
 ngcp-system-tests (26.0.1.4+0~mr26.0.1.4) unstable; urgency=medium
 
   [ Michael Prokop ]
